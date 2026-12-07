@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>СОДЗЕН — вопросы и ответы</title>
+<meta name="description" content="СОДЗЕН — рекламная платформа для прямых трансляций: агентства запускают кампании у стримеров, баннеры показываются через OBS, маркировка через ОРД. Учебный проект.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF7F2}a{color:#B4496A}a:hover{color:#8F3552}
+.dsp{font-family:Jost,Manrope,system-ui,sans-serif}
+.flw{transition:transform .9s cubic-bezier(.34,1.56,.64,1)}.logo:hover .flw{transform:rotate(72deg)}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes fall{0%{transform:translate3d(0,-60px,0) rotate(0)}100%{transform:translate3d(-140px,1200px,0) rotate(600deg)}}@keyframes flut{0%,100%{transform:rotateX(0) translateX(0)}50%{transform:rotateX(65deg) translateX(18px)}}@keyframes bsway{0%,100%{transform:rotate(0)}50%{transform:rotate(-2.4deg)}}
+.in1,.in2,.in3,.in4{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.in2{animation-delay:.1s}.in3{animation-delay:.2s}.in4{animation-delay:.3s}
+.pt{position:absolute;top:-30px;animation:fall 16s linear infinite}.pt svg{display:block;animation:flut 3.2s ease-in-out infinite}
+.branch{transform-origin:100% 6%;animation:bsway 8s ease-in-out infinite}.bl{transform-box:fill-box;transform-origin:center;transition:transform .6s cubic-bezier(.34,1.56,.64,1)}.branch:hover .bl{transform:scale(1.18)}
+.faq{transition:border-color .3s,background-color .3s,transform .3s}.faq:hover{border-color:#1E1D1B !important;transform:translateY(-2px)}.faq[open]{background-color:#FFFFFF !important}.faq summary{list-style:none}.faq summary::-webkit-details-marker{display:none}.faq .pl{transition:transform .35s}.faq[open] .pl{transform:rotate(45deg)}.faq[open] p{animation:up .45s both}
+.back{transition:transform .25s,border-color .25s}.back:hover{transform:translateX(-3px);border-color:#1E1D1B !important}.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(180,73,106,.6)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+</style>
+<script src="js/analytics-config.js"></script>
+<script src="js/analytics.js"></script>
+</head>
+<body>
+<div style="position: relative; overflow: hidden; min-height: 1100px; background: #FAF7F2; color: #1E1D1B; font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<span class="pt" style="left: 8%; animation-delay: -3s"><svg width="18" height="18" viewBox="-10 -10 20 20"><path d="M0 9C-6 4-7-4-3-8L0-6 3-8C7-4 6 4 0 9Z" fill="#F4C6D0" stroke="#E7A9B9" stroke-width=".6"/></svg></span>
+<span class="pt" style="left: 27%; animation-duration: 19s; animation-delay: -9s"><svg width="14" height="14" viewBox="-10 -10 20 20" style="animation-delay: -1s"><path d="M0 9C-6 4-7-4-3-8L0-6 3-8C7-4 6 4 0 9Z" fill="#F7D6DE" stroke="#E7A9B9" stroke-width=".6"/></svg></span>
+<span class="pt" style="left: 46%; animation-duration: 17s; animation-delay: -13s"><svg width="13" height="13" viewBox="-10 -10 20 20"><path d="M0 9C-6 4-7-4-3-8L0-6 3-8C7-4 6 4 0 9Z" fill="#FFFFFF" stroke="#E7A9B9" stroke-width=".8"/></svg></span>
+<span class="pt" style="left: 62%; animation-duration: 14s; animation-delay: -5s"><svg width="16" height="16" viewBox="-10 -10 20 20" style="animation-delay: -2s"><path d="M0 9C-6 4-7-4-3-8L0-6 3-8C7-4 6 4 0 9Z" fill="#F4C6D0" stroke="#E7A9B9" stroke-width=".6"/></svg></span>
+<span class="pt" style="left: 84%; animation-duration: 18s; animation-delay: -12s"><svg width="19" height="19" viewBox="-10 -10 20 20"><path d="M0 9C-6 4-7-4-3-8L0-6 3-8C7-4 6 4 0 9Z" fill="#FFFFFF" stroke="#E7A9B9" stroke-width=".8"/></svg></span>
+<span class="pt" style="left: 95%; animation-duration: 15s; animation-delay: -7s"><svg width="15" height="15" viewBox="-10 -10 20 20" style="animation-delay: -.6s"><path d="M0 9C-6 4-7-4-3-8L0-6 3-8C7-4 6 4 0 9Z" fill="#F4C6D0" stroke="#E7A9B9" stroke-width=".6"/></svg></span>
+</div>
+<svg class="branch" aria-hidden="true" viewBox="0 0 420 260" style="position: absolute; right: -40px; top: 90px; width: 400px; height: 248px; overflow: visible">
+<path d="M428 14 C 384 22 342 38 302 60 C 254 86 208 106 152 120 C 114 130 76 134 38 144" stroke="#1E1D1B" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M302 60 C 308 82 308 102 300 122" stroke="#1E1D1B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<path d="M208 104 C 198 122 196 140 202 158" stroke="#1E1D1B" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M362 32 C 370 50 382 60 398 64" stroke="#1E1D1B" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<g transform="translate(38 144) scale(1.1)"><g class="bl"><g stroke="#1E1D1B" stroke-width="1.2" stroke-linejoin="round"><path d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(72)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(144)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(216)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(288)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/></g><circle r="2.6" fill="#B4496A"/></g></g>
+<g transform="translate(300 122) scale(1.2)"><g class="bl"><g stroke="#1E1D1B" stroke-width="1.2" stroke-linejoin="round"><path d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(72)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(144)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(216)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(288)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/></g><circle r="2.6" fill="#1E1D1B"/></g></g>
+<g transform="translate(202 158)"><g class="bl"><g stroke="#1E1D1B" stroke-width="1.2" stroke-linejoin="round"><path d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(72)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(144)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(216)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(288)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/></g><circle r="2.6" fill="#B4496A"/></g></g>
+<g transform="translate(398 64)"><g class="bl"><g stroke="#1E1D1B" stroke-width="1.2" stroke-linejoin="round"><path d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(72)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(144)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/><path transform="rotate(216)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#F4C6D0"/><path transform="rotate(288)" d="M0-3C-7-6-9-15-5-19L0-16 5-19C9-15 7-6 0-3Z" fill="#FFFFFF"/></g><circle r="2.6" fill="#B4496A"/></g></g>
+</svg>
+
+<header style="position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid #ECE5DA">
+<a href="index.html" class="logo" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #1E1D1B">
+<svg width="40" height="40" viewBox="-84 -86 168 168" aria-hidden="true"><g class="flw"><g stroke="#1E1D1B" stroke-width="4.4" stroke-linejoin="round"><path d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#F4C6D0"/><path transform="rotate(72)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#FFFFFF"/><path transform="rotate(144)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#F4C6D0"/><path transform="rotate(216)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#FFFFFF"/><path transform="rotate(288)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#F4C6D0"/></g><g fill="none" stroke="#B4496A" stroke-width="3.6" stroke-linecap="round"><path d="M-9 -44 C -9 -54 6 -54 6 -46 C 6 -40 -2 -39 -3 -44"/><path transform="rotate(72)" d="M-9 -44 C -9 -54 6 -54 6 -46 C 6 -40 -2 -39 -3 -44"/><path transform="rotate(144)" d="M-9 -44 C -9 -54 6 -54 6 -46 C 6 -40 -2 -39 -3 -44"/><path transform="rotate(216)" d="M-9 -44 C -9 -54 6 -54 6 -46 C 6 -40 -2 -39 -3 -44"/><path transform="rotate(288)" d="M-9 -44 C -9 -54 6 -54 6 -46 C 6 -40 -2 -39 -3 -44"/></g><circle r="13" fill="#B4496A" stroke="#1E1D1B" stroke-width="4"/><g fill="#FFFFFF"><circle cx="0.0" cy="-7.0" r="2.2"/><circle cx="6.7" cy="-2.2" r="2.2"/><circle cx="4.1" cy="5.7" r="2.2"/><circle cx="-4.1" cy="5.7" r="2.2"/><circle cx="-6.7" cy="-2.2" r="2.2"/></g></g></svg>
+<span style="font-family: Jost, Manrope, sans-serif; font-weight: 500; font-size: 20px; letter-spacing: .26em">СОДЗЕН</span>
+</a>
+<a href="index.html" class="back" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; border: 1px solid #E2D9CC; border-radius: 999px; background: #FFFFFF; color: #1E1D1B; text-decoration: none; font-size: 15px; font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>На главную</a>
+</header>
+
+<main style="position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: 72px 24px 88px; display: flex; flex-direction: column; gap: 16px">
+<span class="in1" style="display: inline-flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #B4496A"><svg width="15" height="15" viewBox="-84 -86 168 168" aria-hidden="true"><g stroke="currentColor" stroke-width="11" stroke-linejoin="round"><path d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#F4C6D0"/><path transform="rotate(72)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#FFFFFF"/><path transform="rotate(144)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#F4C6D0"/><path transform="rotate(216)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#FFFFFF"/><path transform="rotate(288)" d="M0 -12 C -18 -18 -34 -36 -34 -54 C -34 -66 -26 -74 -16 -72 C -12 -80 -4 -82 0 -74 C 4 -82 12 -80 16 -72 C 26 -74 34 -66 34 -54 C 34 -36 18 -18 0 -12 Z" fill="#F4C6D0"/></g><circle r="18" fill="#B4496A"/></svg>Помощь</span>
+<h1 class="in2 dsp" style="margin: 0 0 8px; font-weight: 500; font-size: clamp(42px, 5.4vw, 68px); line-height: 1.04; letter-spacing: -0.02em">Вопросы и ответы</h1>
+<p class="in3" style="margin: 0 0 24px; color: #4F4A44; max-width: 560px">Коротко о том, как СОДЗЕН работает для агентств и стримеров.</p>
+<div class="in4" style="display: flex; flex-direction: column; gap: 12px">
+<details class="faq" style="border: 1px solid #E2D9CC; border-radius: 22px; background: #FBF8F3"><summary style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 26px; font-weight: 800; font-size: 18px">Это законно?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4496A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p style="margin: 0; padding: 0 26px 24px; color: #4F4A44">Да. Каждый креатив маркируется через оператора рекламных данных, а статистика показов передаётся в ЕРИР.</p></details>
+<details class="faq" style="border: 1px solid #E2D9CC; border-radius: 22px; background: #FBF8F3"><summary style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 26px; font-weight: 800; font-size: 18px">Какие площадки поддерживаются?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4496A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p style="margin: 0; padding: 0 26px 24px; color: #4F4A44">Начинаем с Twitch, следом VK Видео Live и Rutube.</p></details>
+<details class="faq" style="border: 1px solid #E2D9CC; border-radius: 22px; background: #FBF8F3"><summary style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 26px; font-weight: 800; font-size: 18px">Сколько это стоит?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4496A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p style="margin: 0; padding: 0 26px 24px; color: #4F4A44">Стримерам бесплатно. Агентства платят за подтверждённые показы, сервис берёт комиссию [КОМИССИЯ, %].</p></details>
+<details class="faq" style="border: 1px solid #E2D9CC; border-radius: 22px; background: #FBF8F3"><summary style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 26px; font-weight: 800; font-size: 18px">Не будет ли рекламы слишком много?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B4496A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p style="margin: 0; padding: 0 26px 24px; color: #4F4A44">Стример задаёт лимит рекламы на стрим, а показы распределяются равномерно.</p></details>
+</div>
+<div class="in4" style="margin-top: 28px; padding: 32px; border-radius: 28px; background: #1E1D1B; color: #FAF7F2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px"><b class="dsp" style="font-weight: 500; font-size: 30px; line-height: 1.1">Не нашли ответ?</b><span style="color: #D9D3CB">Напишите нам: [EMAIL ПОДДЕРЖКИ]</span></div>
+<a href="index.html" class="btn" style="display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; min-height: 52px; box-sizing: border-box; border-radius: 999px; background: #F4C6D0; color: #1E1D1B; text-decoration: none; font-weight: 800">Вернуться на главную</a>
+</div>
+</main>
+
+<footer style="position: relative; z-index: 1; border-top: 1px solid #ECE5DA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #6F6A63">
+<span>© 2026 СОДЗЕН · учебный проект</span>
+<span>Реклама в стримах: Twitch → VK Видео Live → Rutube</span>
+</div>
+</footer>
+</div>
+<script src="js/faq.js"></script>
+</body>
+</html>
