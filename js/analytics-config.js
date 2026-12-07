@@ -6,7 +6,7 @@
  * Пока значение null, соответствующий сервис просто не подключается.
  */
 window.SODZEN_ANALYTICS = {
-  metrikaId: null,
+  metrikaId: 114942130,
   ga4Id: null,
   vkPixelId: null
 };
