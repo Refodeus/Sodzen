@@ -7,6 +7,6 @@
  */
 window.SODZEN_ANALYTICS = {
   metrikaId: 114942130,
-  ga4Id: 'GTM-K2BNP6PL',
+  ga4Id: 'G-814QZ760EN',
   vkPixelId: null
 };
